@@ -1,8 +1,9 @@
-import { findUp } from "find-up";
+import { findUpSync } from "find-up";
 import dotenv from "dotenv";
 
-async function loadNearestEnv() {
-  const envPath = await findUp(".env");
+function loadNearestEnv() {
+  const envPath = findUpSync(".env");
+  console.log("Loading .env file...");
   if (envPath) {
     dotenv.config({ path: envPath });
     console.log(`Loaded .env from: ${envPath}`);
