@@ -1,0 +1,16 @@
+{
+  "name": "@llms-rundown/llm-basics",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cli": "tsx ./cli.ts"
+  },
+  "dependencies": {
+    "@llms-rundown/llm-core": "1.0.0",
+    "cmd-ts": "^0.14.3",
+    "tsx": "^4.21.0"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
