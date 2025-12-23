@@ -3,6 +3,6 @@
     "private": true,
     "workspaces": [
         "llm-core",
-        "Chapters/1-llm-basics/project"
+        "Chapters/*/project"
     ]
 }

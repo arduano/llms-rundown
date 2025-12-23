@@ -1,0 +1,18 @@
+{
+  "name": "@llms-rundown/llm-conversations",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "cli": "tsx ./cli.ts"
+  },
+  "dependencies": {
+    "@llms-rundown/llm-core": "1.0.0",
+    "ai": "^5.0.116",
+    "cmd-ts": "^0.14.3",
+    "tsx": "^4.21.0"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

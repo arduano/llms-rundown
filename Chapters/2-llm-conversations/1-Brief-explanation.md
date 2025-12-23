@@ -4,7 +4,7 @@ The most visible way of interacting with LLMs is via a conversation interface. A
 
 As explained in the previous chapter, there's no actual conversation happening, it's just prompting trickery to provide past conversation history to every single LLM call.
 
-## So where does memory come from?
+## So where do conversations/memory come from?
 
 Since LLMs are stateless, any "memory" or "context" must be provided as part of the input.
 
